@@ -24,6 +24,30 @@
           "value": "这一猜想询问，在全局谱主序约束下，对可能重叠的子系统边缘态优化凸酉不变目标之和时，是否总能用在乘积基下为对角的态取得最优值。"
         }
       },
+      "review": {
+        "boundary_cases": "All subsets, including the empty and full subsets, contribute terms. An empty tensor product is one dimensional, so zero parties give a scalar case. A zero dimensional local space would leave no global probability vector. Repeated and zero probabilities are allowed.",
+        "correspondence": {
+          "conclusion": "For those data, one feasible global state diagonal in the product basis has objective at least as large as every feasible global state.",
+          "correspondence": "Selecting local orthonormal bases gives the dependent finite index products. Positivity, trace one, partial trace, spectral majorization and all marginal function conditions are preserved by passing to these coordinates.",
+          "definitions": "The manuscript’s density states and partial traces are represented by finite complex matrices and the sum over complementary coordinates. Spectral feasibility is equivalent to membership in the unitary orbit convex hull by equation three of Section Two.",
+          "hypotheses": "The statement quantifies over finite positive local dimensions, all probability vectors on the global basis, and an admissible continuous convex unitarily invariant real objective for every subset.",
+          "reviewer": "site-review-wKKVlo5xBMad3Z-8H7Pydr3X9vsTZBesR8eCguh3NDQ",
+          "scope": "This is the general Section Five conjecture on page twenty-eight, including overlapping marginals. The authors give a partition special case in the first proposition of Section Five. The separate ordered word Schatten question is item one of Section Six.",
+          "source_statement": "Section Five of the third arXiv version gives the objective in equation three and its spectral constraint in equation four, then explicitly conjectures that a classical optimal point exists."
+        },
+        "dependencies": "Section Two supplies the state and spectral majorization conventions, including the unitary orbit equivalence. Section Three supplies classical diagonality. The frozen statement uses Mathlib for the finite matrix and convexity definitions.",
+        "domains": "All matrices are over the complex numbers, while the objective values, convex combinations and reference vector entries are real. Each marginal objective domain includes all densities on the associated tensor factor.",
+        "evidence": {
+          "audit_sha256": "f0d7c03e73cf315f400c6464eb0740c51655c738b759e093fdbaf98eee76bad7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "28ae5be51198f8e16a1560a496224383f4f7bbbef10e1d14ee15d9b3bc956516"
+        },
+        "nonvacuity": "The diagonal matrix of the reference vector is a density matrix in its own unitary orbit, so the feasible set is always nonempty. The required witness must in addition attain the maximum over that set.",
+        "preparer": "site-publication-e6276474c60a80e627f3a0c0c515361da2230358",
+        "reviewer": "site-review-wKKVlo5xBMad3Z-8H7Pydr3X9vsTZBesR8eCguh3NDQ",
+        "source_sha256": "6ab211706587b439448fde6c67c34dae052c1bc3dad9a3de3a5daeb82b6c11bf",
+        "target_digest": "896fcf272048eb2cd05fe82136a9f52c6960fc5dcee875ff91e0265825d521a9"
+      },
       "source": {
         "authors": [
           "Mohammad A. Alhejji",
@@ -35,7 +59,7 @@
         "revision": "e6276474c60a80e627f3a0c0c515361da2230358",
         "sha256": "6ab211706587b439448fde6c67c34dae052c1bc3dad9a3de3a5daeb82b6c11bf"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "896fcf272048eb2cd05fe82136a9f52c6960fc5dcee875ff91e0265825d521a9"
     }
   }
