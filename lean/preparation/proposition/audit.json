@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "An empty product of basis indices has one element, so it represents a one dimensional complex factor. A zero dimensional local factor would preclude a global probability vector.",
+      "clause": "local-spaces-and-tensor-indices",
+      "conclusion": "Joining local and complementary basis indices produces the global index used in the partial trace.",
+      "definitions": "The dependent products of finite basis indices give the global tensor basis, the selected tensor basis, and the complementary tensor basis.",
+      "dependencies": "The representation uses the tensor product coordinates from the chosen orthonormal bases and the corresponding finite index products.",
+      "hypotheses": "Each local factor is a finite dimensional complex inner product space of positive dimension with orthonormal coordinates.",
+      "nonvacuity": "All positive local dimensions admit basis indices, and any fixed local orthonormal bases give the same coordinate formulation.",
+      "quantifiers": "The party count and every local dimension are arbitrary, and every subsystem is indexed by a finite subset of those same parties.",
+      "scope_and_credit": "The general family of local spaces is from Section Five of Alhejji and Knill, with computational basis terminology from Section Three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Tracing out the full system gives the scalar one for a density matrix. Tracing over the empty complement leaves the original state in its global coordinates.",
+      "clause": "density-and-marginals",
+      "conclusion": "Each objective term receives the marginal on its own subsystem, which is in the density set contained in that term’s domain.",
+      "definitions": "Density means positive semidefinite and trace one. The partial trace sums global entries with a common complementary basis index.",
+      "dependencies": "The definitions use finite matrix sums and the usual positivity and trace preservation properties of partial trace.",
+      "hypotheses": "The global matrix is a density matrix whenever it is feasible, and the partial trace of a density matrix is a density matrix on the retained factor.",
+      "nonvacuity": "For example, a diagonal rank one density matrix has a well defined trace one marginal for every subsystem.",
+      "quantifiers": "The density predicate works on every local and global matrix type. The marginal construction is given for every subsystem.",
+      "scope_and_credit": "Section Two defines the state set, and equations one through four of Section Five use the corresponding subsystem marginals.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero entries and repeated entries are allowed, as is the singleton probability vector when the global dimension is one.",
+      "clause": "reference-probability-vector",
+      "conclusion": "The reference matrix is a state and has the prescribed vector as its spectrum after decreasing rearrangement.",
+      "definitions": "The length of this vector is the product of the local dimensions. Its entries become the diagonal of a global reference matrix.",
+      "dependencies": "The interpretation uses the size of the finite global basis and the eigenvalues of a real diagonal matrix.",
+      "hypotheses": "The entries are nonnegative and sum to one. The order of the entries can be arbitrary.",
+      "nonvacuity": "A point mass at any global basis index and the uniform vector are both admissible choices.",
+      "quantifiers": "After choosing the party count and local factors, the conjecture ranges over every real probability vector indexed by the global tensor basis.",
+      "scope_and_credit": "The arbitrary probability measure occurs in Alhejji and Knill’s formulation immediately before equation three of Section Five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality of spectra is allowed. In dimension one the proper prefix conditions are empty, and equality of the full sums still applies.",
+      "clause": "spectral-majorization",
+      "conclusion": "Each proper decreasing spectral prefix of a feasible state has a sum at most the corresponding reference prefix. The total sums are equal.",
+      "definitions": "The ordered eigenvalue vector of a feasible state is majorized by the reference vector. The convex hull of the unitary orbit of its diagonal reference is the equivalent matrix condition.",
+      "dependencies": "Section Two equation one defines vector majorization, and equation three supplies the equivalence with the convex hull of the unitary orbit.",
+      "hypotheses": "The matrices in the target are density matrices, and the reference vector has nonnegative entries with total one.",
+      "nonvacuity": "The diagonal reference matrix is feasible, witnessed by the identity unitary and membership of the orbit in its convex hull.",
+      "quantifiers": "The same feasibility predicate applies to every global matrix, including the claimed optimum and every comparison state.",
+      "scope_and_credit": "This is the nonstrict feasibility constraint in equation four of Section Five. The paper discusses prescribed spectra as motivation for this formulation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Constant functions are admissible. The empty subsystem contributes the same value for each global density matrix.",
+      "clause": "subsystem-objective-family",
+      "conclusion": "The objective can be evaluated on every feasible marginal, with every function receiving the subsystem and marginal appropriate to it.",
+      "definitions": "The admissible domain contains all local density matrices, and the function is continuous and convex on that domain. Conjugation preserves both the domain and the value.",
+      "dependencies": "The local density set is convex and invariant under unitary conjugation, so restricting admissible objectives to this set preserves the optimization problem.",
+      "hypotheses": "The function conditions hold on their stated domains. A function defined there can be extended as a Lean function with arbitrary values outside its domain.",
+      "nonvacuity": "One can choose the whole local matrix space as a domain and take a constant function, or choose a convex spectral function on local density matrices.",
+      "quantifiers": "Each subsystem has its own domain and real valued function, and the assumptions apply to every subsystem and every appropriate local unitary.",
+      "scope_and_credit": "The function hypotheses are the sentence following equations three and four of Section Five. The general conjecture permits nonconstant terms on overlapping subsystems.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The sum includes the empty and full subsets of parties. The tie case is allowed by the weak inequality.",
+      "clause": "sum-and-maximization",
+      "conclusion": "Every feasible comparison has objective value at most that of the one classical feasible witness, exactly as required for a maximum.",
+      "definitions": "The objective is the sum of the function values on the corresponding state marginals, indexed by all subsets of parties.",
+      "dependencies": "The comparison uses the previously fixed marginal and feasibility definitions together with the finite sum over all subsets.",
+      "hypotheses": "Both the witness and the comparison state must meet the same spectral feasibility and density conditions for the prescribed vector.",
+      "nonvacuity": "The feasible set contains the diagonal reference density, so optimality always compares the witness with a nonempty feasible set.",
+      "quantifiers": "For each admissible choice of data, one global witness is chosen before quantifying over all feasible comparison states.",
+      "scope_and_credit": "Equation three gives the maximization objective and equation four gives feasibility. The next sentence by Alhejji and Knill asks for a classical optimal point.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The off-diagonal condition is automatic in a one dimensional global space. The paper separately records the point mass and partition cases.",
+      "clause": "classical-witness",
+      "conclusion": "The maximizing state must be classical in the selected product basis. The comparison condition ranges over the full feasible set.",
+      "definitions": "Classical means diagonal in the tensor basis built from the chosen local orthonormal bases. Off-diagonal zero expresses that definition in coordinates.",
+      "dependencies": "Product changes of basis preserve global spectra. The local unitary invariance of each term preserves the objective under those changes of basis.",
+      "hypotheses": "The chosen bases give the basis indices in the target. Changing local bases conjugates both global states and their local marginals by the corresponding unitaries.",
+      "nonvacuity": "There are classical feasible states, including the diagonal reference. The conjectural condition asks that one of them attain the unrestricted maximum.",
+      "quantifiers": "One global feasible state must have all off-diagonal entries zero in the product basis, and it is compared with every feasible state.",
+      "scope_and_credit": "The classical terminology is on page thirteen. The full conjecture and the partition result are due to Alhejji and Knill and appear on pages twenty-eight and twenty-nine respectively.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "28ae5be51198f8e16a1560a496224383f4f7bbbef10e1d14ee15d9b3bc956516",
+  "repository": "lean4human/L4H-20261211-045944-7E5A-ClassicalOptimumForDualSpinAlignment",
+  "reviewer_operation": "site-review-wKKVlo5xBMad3Z-8H7Pydr3X9vsTZBesR8eCguh3NDQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The complete conjecture is the sentence immediately after equations three and four of Section Five, read with the preceding definitions and objective function assumptions. The clauses cover the local spaces and chosen product basis, all density and marginal types, the reference probability vector, the full spectral majorization condition, the family of admissible objectives, the sum with its maximizing inequality and the classical witness. The original authors state the point mass case and prove the partition case, while the frozen quantifiers retain the full conjecture on arbitrary subsets.",
+  "source_digest": "6ab211706587b439448fde6c67c34dae052c1bc3dad9a3de3a5daeb82b6c11bf",
+  "target_id": "proposition"
+}
