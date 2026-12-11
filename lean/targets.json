@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-045944-7E5A-ClassicalOptimumForDualSpinAlignment",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every choice of spaces, probability vector and function family satisfying the assumptions, does there exist a classical state $\\tau^\\star\\in D(H_{[n]})$ with $\\lambda(\\tau^\\star)\\preceq p$ such that the following holds for every $\\tau\\in D(H_{[n]})$ with $\\lambda(\\tau)\\preceq p$?\n\n$$\\sum_{I\\subseteq [n]} f_I(\\tau_I)\\le \\sum_{I\\subseteq [n]} f_I(\\tau_I^\\star).$$\n\nA state is classical if it is diagonal in the product of the chosen orthonormal bases of the local spaces.",
+          "title": "Classical optimizers in the dual spin alignment conjecture",
+          "value": "The conjecture asks whether maximizing a sum of convex, unitarily invariant functions of possibly overlapping marginals under a constraint on the global spectrum requires any states beyond those diagonal in a product basis."
+        },
+        "zh": {
+          "statement": "对满足上述条件的任意空间族、概率向量和函数族，是否存在经典态 $\\tau^\\star\\in D(H_{[n]})$，满足 $\\lambda(\\tau^\\star)\\preceq p$，并且对每个满足 $\\lambda(\\tau)\\preceq p$ 的 $\\tau\\in D(H_{[n]})$ 都有下列不等式？\n\n$$\\sum_{I\\subseteq [n]} f_I(\\tau_I)\\le \\sum_{I\\subseteq [n]} f_I(\\tau_I^\\star).$$\n\n经典态指在各局部空间所选正交归一基的张量积基下为对角的态。",
+          "title": "对偶自旋对齐猜想中的经典最优态",
+          "value": "这一猜想询问，在全局谱主序约束下，对可能重叠的子系统边缘态优化凸酉不变目标之和时，是否总能用在乘积基下为对角的态取得最优值。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Mohammad A. Alhejji",
+          "Emanuel Knill"
+        ],
+        "locator": "Section Five, equations three and four and the conjecture immediately following them, page 28 of the third arXiv version.",
+        "path": "README.md",
+        "prior_credit": "Alhejji and Knill posed the conjecture and proved the case in which all nonconstant terms are supported on the blocks of a partition of the parties.",
+        "revision": "e6276474c60a80e627f3a0c0c515361da2230358",
+        "sha256": "6ab211706587b439448fde6c67c34dae052c1bc3dad9a3de3a5daeb82b6c11bf"
+      },
+      "state": "preparing",
+      "target_digest": "896fcf272048eb2cd05fe82136a9f52c6960fc5dcee875ff91e0265825d521a9"
+    }
+  }
 }
